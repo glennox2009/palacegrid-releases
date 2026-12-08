@@ -27,6 +27,7 @@ on:
         options:
           - macos-latest
           - macos-15
+          - macos-15-intel
         default: macos-latest
       macos_only:
         description: Build only macOS, preserving any existing Windows release assets
