@@ -22,11 +22,13 @@ on:
         required: true
         default: main
       macos_runner:
-        description: macOS runner image (use macos-15 when the latest image is busy)
+        description: macOS runner image for the universal build
         type: choice
         options:
           - macos-latest
           - macos-15
+          - macos-26-intel
+          - macos-15-intel
         default: macos-latest
       macos_only:
         description: Build only macOS, preserving any existing Windows release assets
